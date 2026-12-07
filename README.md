@@ -27,6 +27,12 @@ Testing with Jest, React Testing Library, Cypress and Selenium. Performance with
 
 I write about frontend performance, rendering strategy and the boring decisions that keep a codebase alive. Articles live on [dev.to](https://dev.to/shireff) and on [shireff.dev](https://shireff.dev).
 
+Three series run in parallel. Every post is the written version of a short video, with that video embedded at the top:
+
+- **TypeScript, one video at a time** - nine posts in English: `readonly`, interface vs type, `any` vs `unknown`, `as const` and literal widening, `as` vs `satisfies`, enums, `never` and exhaustive switches, `@ts-ignore` vs `@ts-expect-error`, and the non-null assertion. [Read the series on dev.to](https://dev.to/shireff)
+- **TypeScript بالعربي** - the same nine topics in Arabic, each with its Arabic video. [Read the series on Hashnode](https://shireff.hashnode.dev)
+- **Lessons from real projects** - eight posts on the decisions behind shipped work, in both languages: [English](https://dev.to/shireff) and [Arabic](https://shireff.hashnode.dev).
+
 Short TypeScript videos: [English](https://www.youtube.com/@strictmodets) and [Arabic](https://www.youtube.com/@strictmodear).
 
 ## What people I've worked with say
