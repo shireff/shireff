@@ -27,6 +27,8 @@ Testing with Jest, React Testing Library, Cypress and Selenium. Performance with
 
 I write about frontend performance, rendering strategy and the boring decisions that keep a codebase alive. Articles live on [dev.to](https://dev.to/shireff) and on [shireff.dev](https://shireff.dev).
 
+Short TypeScript videos: [English](https://www.youtube.com/@strictmodets) and [Arabic](https://www.youtube.com/@strictmodear).
+
 ## What people I've worked with say
 
 > "He was responsible for most of the project's foundation, which he developed with clean, well-structured code."
